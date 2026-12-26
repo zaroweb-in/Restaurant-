@@ -13,7 +13,7 @@ $('nav').onclick=()=>$('nav').classList.remove('open')
 $('footer div').innerHTML=[...house.news,...house.news].map(x=>'<small>'+x+'</small>').join('')
 let index=2, rotation=0, drag, moved=false
 const spin=$('#spin')
-spin.innerHTML=food.slice(0,8).map(([name],i)=>`<button class="plate" aria-label="${name}" style="--a:${-151+(i-2)*45}deg"><img draggable="false" src="${img('s'+i)}" alt=""></button>`).join('')
+spin.innerHTML=food.slice(0,8).map(([name],i)=>`<button class="plate" aria-label="${name}" style="--a:${-151+(i-2)*45}deg"><img draggable="false" src="${img(i)}" alt=""></button>`).join('')
 all('.plate').forEach((b,i)=>{
  b.onclick=e=>{if(moved&&e.detail)return;i===index?detail(i):go(i)}
  const hi=new Image();hi.src=img(i);hi.decode().then(()=>b.firstChild.src=hi.src)
