@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Wok — Chinese Kitchen by the Sea</title><meta name="description" content="Explore our seaside Chinese kitchen, hand-folded dim sum, wok-fired dishes and cocktail bar."><link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header>
+<a class="logo" href="#home" aria-label="The Wok home"><svg viewBox="0 0 112 54" fill="white"><text x="2" y="17" font-family="wide" font-size="16">THE</text><text x="1" y="49" font-family="wide" font-size="34">W</text><text x="78" y="49" font-family="wide" font-size="34">K</text><path d="M38 34Q58 40 79 30Q74 50 55 50Q42 49 38 34M72 31L103 2L106 5L76 34"/><path fill="#ff782c" d="M49 32Q39 24 52 12Q50 20 55 20Q62 12 57 2Q74 14 68 23L74 17Q76 30 63 33L60 23L54 33Z"/></svg></a>
+<nav><a href="#home">Home</a><a href="#cocktails">Cocktails</a><a href="#menu">Menu</a><a href="#kitchen">Kitchen</a></nav>
+<button class="outline" data-map>Book in 3D</button><a class="cta" href="#book">Book a table <b>↗</b></a><button id="burger" aria-label="Toggle navigation">☰</button></header>
+<main>
+<section id="home">
+<div id="wheel"><svg viewBox="0 0 100 100"><path id="arc" fill="none" d="M27 50a23 23 0 1 1 46 0a23 23 0 1 1 -46 0"/><text><textPath href="#arc">SEA • FIRE &amp; SMOKE • THE WOK • CHINESE KITCHEN •</textPath></text></svg><div id="ring"></div><div id="spin"></div></div>
+<div class="intro"><div class="brand"><span>鑊<br>氣</span>The Wok · Chinese kitchen by the sea</div>
+<div id="info" aria-live="polite"></div>
+<div class="controls"><button id="back" aria-label="Previous dish">←</button><div id="dots"></div><button id="next" aria-label="Next dish">→</button></div>
+<small class="hint">↔ &nbsp; Drag the table &nbsp; · &nbsp; Tap a dish to explore</small></div><small id="hours"></small></section>
+<section id="build" class="pad"><div id="platter"></div><div><h2>Set your own table</h2><div class="tabs" id="cats"></div><div id="list"></div></div><aside><h3>Your table</h3><div id="ticket"></div><a class="cta" href="#book">Order with my booking <b>↓</b></a></aside></section>
+<section id="kitchen" class="pad"><div class="banner"><small>The kitchen</small><h2>Clean flavours, fierce fire,<br><em>honest</em> ingredients</h2><a href="#menu" class="cta">See the menu ↗</a></div><div id="combos"></div></section>
+<section class="pad center"><small>Food &amp; drinks</small><h2>Dining at The Wok</h2><div id="strips"></div></section>
+<section id="cocktails"><div class="pin">
+<svg width="100%" height="105"><path id="wave" fill="none" stroke="#650e20" stroke-width="46"/><text dy="6" fill="#fff6d8" style="font:17px poster;letter-spacing:4px"><textPath href="#wave" id="ribbon"></textPath></text></svg>
+<h2><span id="typed">Wildly</span><br>Delicious.</h2><div id="track"></div><div class="meter"><progress max="7" value="0"></progress> <small id="count"></small></div></div></section>
+<section class="pad"><div id="deal"><div id="offer"></div><button aria-label="Previous offer" id="prevOffer">←</button><button aria-label="Next offer" id="nextOffer">→</button></div><div id="offers"></div></section>
+<section id="menu"><div class="pin center"><small>The menu</small><h2>Open the <em>book</em></h2><div id="spread"></div><div id="chapters" class="tabs"></div></div></section>
+<section id="fire" class="pad center"><div class="outlineText">Fire &amp; Steam · Wok Hei · Dim Sum</div><div id="compare"><div class="flame"></div><div class="steam"></div><h2>Two stations.<br>One kitchen.</h2><a href="#book" class="cta">Book a reservation ↗</a><button data-map>Pick your seat in 3D ↗</button><span>02 Fire<small>Wok hei at 400°</small></span><span>03 Steam<small>Bamboo, slow &amp; soft</small></span><div id="divider"></div><input type="range" aria-label="Compare fire and steam" id="wipe"></div></section>
+<section id="bar"><div><small>At the bar this week</small><h2>Every night has a mood.</h2></div><div id="nights"></div></section>
+<section id="book" class="pad"><div class="booking"><div id="photo"><h2>Book a table.</h2><div id="summary"></div></div>
+<form><small>Choose a date</small><div id="dates"></div><small>Time · IST</small><div id="times"></div><small>Pick your seat</small><div id="zones"></div>
+<div class="row"><small>Guests</small><button type="button" id="less">−</button><strong id="qty">2</strong><button type="button" id="more">+</button></div>
+<div class="row"><input placeholder="Your name" aria-label="Your name" required pattern=".*\S.*" autocomplete="name"><input placeholder="Phone number" aria-label="Phone number" required type="tel" autocomplete="tel" pattern="[+]?[0-9 ]{7,18}"></div><p id="pre"></p><div class="row"><button class="cta">Request my table ↗</button><button type="button" data-map>Book in 3D view</button></div><p>Demo only · No reservation will be sent.</p><output></output></form></div></section>
+</main><footer><div></div></footer>
+<dialog><button id="close" aria-label="Close">×</button><div id="detail"></div></dialog></body></html>
